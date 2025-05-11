@@ -1,4 +1,3 @@
-
 There are several ways to obtain the address of a Jetton Wallet.
 
 ---

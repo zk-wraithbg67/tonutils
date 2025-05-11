@@ -1,4 +1,3 @@
-
 There are several ways to obtain the address of an NFT Item.
 
 ---
@@ -76,7 +75,7 @@ from tonutils.utils import slice_hash
 async def main() -> None:
     client = ToncenterV3Client()
     domain_name = "temp"
-    domain_index = slice_hash(begin_cell().store_string(domain_name))[1]
+    domain_index = slice_hash(begin_cell().store_string(domain_name))
     collection_address = "EQC3dNlesgVD8YbAazcauIrXBPfiVhMMr5YYk2in0Mtsz0Bz"
 
     nft_address = await Collection.get_nft_address_by_index(
@@ -111,7 +110,7 @@ from tonutils.utils import string_hash
 async def main() -> None:
     client = ToncenterV3Client()
     token_name = "8888888"
-    token_index = string_hash(token_name)[1]
+    token_index = string_hash(token_name)
     collection_address = "EQAOQdwdw8kGftJCSFgOErM1mBjYPe4DBPq8-AhF6vr9si5N"
 
     nft_address = await Collection.get_nft_address_by_index(
